@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>StdJS</title>
+    <meta name="description" content="StdJS 是一款面向高级 Web 开发者的 JavaScript 库。">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../style/common/base.css">
+    <link rel="stylesheet" href="../style/common/index.css">
+    <script src="../javascript/common/std.min.js"></script>
+    <script src="../javascript/common/base.js"></script>
+    <script src="../javascript/common/index.js"></script>
+    <script type="text/std-animation">
+        @keyframes lockedProjectIcon{0%{filter:brightness(1)}100%{filter:brightness(1.8)}}
+        @keyframes unlockProjectIcon{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+    </script>
+</head>
+<body>
+<div class="header"><div class="_links font2">
+    <a class="_link selected" href="./"><span class="_name1">网站首页</span><span class="_name2">首页</span></a>
+    <a class="_link" href="download.html"><span class="_name1">下载 StdJS</span><span class="_name2">下载</span></a>
+    <a class="_link" href="log.html"><span class="_name1">相关日志</span><span class="_name2">日志</span></a>
+    <a class="_link" href="https://doc.stdjs.com/"><span class="_name1">API 文档</span><span class="_name2">文档</span></a>
+    <a class="_link" href="../en/"><span class="_name1">English</span><span class="_name2">EN</span></a>
+    <a class="_link" href="../ja/"><span class="_name1">日本語</span><span class="_name2">日本語</span></a>
+    <a class="_link" href="../es/"><span class="_name1">Español</span><span class="_name2">ES</span></a>
+</div></div>
+<div class="body">
+    <div class="title"><div class="_name"><h1 class="font1">StdJS</h1></div>
+        <div class="_text">StdJS 是一款面向高级 Web 开发者的 JavaScript 库。它使 JavaScript 更规范、更有组织性和协调性，让开发过程更简单、更清晰，效率前所未有。它改变了 JavaScript 的编码方式，并将其价值提升到理想的高度。</div>
+    </div>
+    <div class="client">
+        <div class="_labels _left">
+            <a class="_label" data-with="features" href="#">StdJS 特点</a>
+            <a class="_label" data-with="examples" href="#">代码例子</a>
+            <a class="_label" data-with="projects" href="#">相关链接</a>
+        </div>
+        <a class="_download font1" href="download.html" hidefocus><table><tbody><tr><td><div class="_name">Download</div><div class="_text">最新版本：{{LatestVersion}}</div></td></tr></tbody></table></a>
+        <div class="_labels _right">
+            <a class="_label" data-with="problems" href="#">解决的问题</a>
+            <a class="_label" href="https://doc.stdjs.com/">学习 StdJS</a>
+            <a class="_label" href="mailto:a@stdjs.com">联系我们</a>
+        </div>
+    </div>
+</div>
+<div class="detailPage" id="detailPage" tabindex="1">
+    <div class="_close" title="关闭"></div>
+    <div class="_nav">
+        <div class="_item _close" data-action="close" title="关闭"></div>
+        <div class="_item _features" data-action="features" title="StdJS 特点"></div>
+        <div class="_item _problems" data-action="problems" title="解决的问题"></div>
+        <div class="_item _examples" data-action="examples" title="代码例子"></div>
+        <div class="_item _projects" data-action="projects" title="相关链接"></div>
+    </div>
+    <div class="_details">
+        <div class="_detail _features">
+            <div class="_title">StdJS 的特点</div>
+            <div class="_item"><div class="_title font1">功能设计</div><div class="_description">修复 JavaScript 本身的缺陷并改良现有技术，同时内置多种独有技术。功能灵活、可塑性高，不受语言本身限制。</div></div>
+            <div class="_item _last"><div class="_title font1">底层架构</div><div class="_description">内部结构精细、耦合度高，采用模块化设计并具有较高的代码复用性。每项功能都有实际用途，没有多余设计或代码；模块和方法均可扩展。</div></div>
+            <div class="_item"><div class="_title font1">性能</div><div class="_description">在高度复杂的大型工程中，性能跑分可媲美原生代码。在相同功能下，综合性能超过 StdJS 的第三方库极少，甚至不存在。</div></div>
+            <div class="_item _last"><div class="_title font1">API 设计</div><div class="_description">依据神经生物学和认知心理学设计，使 API 更容易联想、推算和记忆，从逻辑上解决学习与开发的复杂度。</div></div>
+        </div>
+        <div class="_detail _problems">
+            <div class="_title">解决的问题</div>
+            <div class="_problem"><div class="_title font1">重复编写代码</div><div class="_content">为实现相似功能反复编写相同代码，会耗费时间并使创作变成重复过程。</div></div>
+            <div class="_problem"><div class="_title font1">功能难以实现</div><div class="_content">大型复杂工程会增加开发难度，并减少用于创作的时间。</div></div>
+            <div class="_problem"><div class="_title font1">浏览器兼容问题</div><div class="_content">不同浏览器的行为差异可能导致代码异常、取值错误或功能不受支持。</div></div>
+            <div class="_problem"><div class="_title font1">缺乏可控性</div><div class="_content">功能无法动态调整会限制复用，并导致一次性代码不断增加。</div></div>
+        </div>
+        <div class="_detail _examples">
+            <div class="_title">代码例子</div>
+            <div class="_example"><pre><code class="javascript">/*
+* 创建一个 div，包含十个文本为 abc 的 span 子节点，并添加到 body。
+*/
+var abc = new Std.dom("div&gt;span{abc}*10","body");</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* 并行加载三个外部资源。
+*/
+Std.require("1.js","1.css","123.png");</code></pre></div>
+        </div>
+        <div class="_detail _projects">
+            <div class="_title">StdJS 相关链接</div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://www.stdjs.com/">StdJS</a><div class="_content">通用 JavaScript 核心库。</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://ui.stdjs.com/">Std UI Kit</a><div class="_content">UI 组件库。</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://doc.stdjs.com/">StdDoc</a><div class="_content">Std 文档中心。</div></div></div>
+        </div>
+        <div class="_detail _subscribe"><div class="_text">留下邮箱地址以接收 StdJS 更新。</div><div class="_input"><input type="text" id="email" placeholder="you@domain.com"></div><div class="_submit" id="emailSubmit">提交</div><div class="_message font3" id="emailMsg"></div></div>
+    </div>
+</div>
+</body>
+</html>

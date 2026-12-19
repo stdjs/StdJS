@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>StdJS</title>
+    <meta name="description" content="StdJS は上級 Web 開発者向けの JavaScript ライブラリです。">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../style/common/base.css">
+    <link rel="stylesheet" href="../style/common/index.css">
+    <script src="../javascript/common/std.min.js"></script>
+    <script src="../javascript/common/base.js"></script>
+    <script src="../javascript/common/index.js"></script>
+    <script type="text/std-animation">
+        @keyframes lockedProjectIcon{0%{filter:brightness(1)}100%{filter:brightness(1.8)}}
+        @keyframes unlockProjectIcon{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+    </script>
+</head>
+<body>
+<div class="header"><div class="_links font2">
+    <a class="_link selected" href="./"><span class="_name1">ホーム</span><span class="_name2">ホーム</span></a>
+    <a class="_link" href="download.html"><span class="_name1">StdJS ダウンロード</span><span class="_name2">ダウンロード</span></a>
+    <a class="_link" href="log.html"><span class="_name1">関連ログ</span><span class="_name2">ログ</span></a>
+    <a class="_link" href="https://doc.stdjs.com/"><span class="_name1">API ドキュメント</span><span class="_name2">ドキュメント</span></a>
+    <a class="_link" href="../en/"><span class="_name1">English</span><span class="_name2">EN</span></a>
+    <a class="_link" href="../zh-cn/"><span class="_name1">简体中文</span><span class="_name2">中文</span></a>
+    <a class="_link" href="../es/"><span class="_name1">Español</span><span class="_name2">ES</span></a>
+</div></div>
+<div class="body">
+    <div class="title"><div class="_name"><h1 class="font1">StdJS</h1></div>
+        <div class="_text">StdJS は上級 Web 開発者向けの JavaScript ライブラリです。JavaScript に規範性、組織性、協調性をもたらし、開発をより簡単かつ明確にし、これまでにない効率を実現します。JavaScript の書き方を変え、その価値を理想的な水準まで高めます。</div>
+    </div>
+    <div class="client">
+        <div class="_labels _left">
+            <a class="_label" data-with="features" href="#">StdJS の特長</a>
+            <a class="_label" data-with="examples" href="#">コード例</a>
+            <a class="_label" data-with="projects" href="#">関連リンク</a>
+        </div>
+        <a class="_download font1" href="download.html" hidefocus><table><tbody><tr><td><div class="_name">Download</div><div class="_text">最新バージョン: {{LatestVersion}}</div></td></tr></tbody></table></a>
+        <div class="_labels _right">
+            <a class="_label" data-with="problems" href="#">解決する問題</a>
+            <a class="_label" href="https://doc.stdjs.com/">StdJS を学ぶ</a>
+            <a class="_label" href="mailto:a@stdjs.com">お問い合わせ</a>
+        </div>
+    </div>
+</div>
+<div class="detailPage" id="detailPage" tabindex="1">
+    <div class="_close" title="閉じる"></div>
+    <div class="_nav">
+        <div class="_item _close" data-action="close" title="閉じる"></div>
+        <div class="_item _features" data-action="features" title="特長"></div>
+        <div class="_item _problems" data-action="problems" title="問題"></div>
+        <div class="_item _examples" data-action="examples" title="コード例"></div>
+        <div class="_item _projects" data-action="projects" title="関連リンク"></div>
+    </div>
+    <div class="_details">
+        <div class="_detail _features">
+            <div class="_title">StdJS の特長</div>
+            <div class="_item"><div class="_title font1">機能設計</div><div class="_description">JavaScript 自体の欠点を修正し、既存技術を改良します。独自技術も複数備え、柔軟で拡張性が高く、言語自体の制約を受けません。</div></div>
+            <div class="_item _last"><div class="_title font1">基盤アーキテクチャ</div><div class="_description">精緻で結合度の高い内部構造と、モジュール化された設計により、高いコード再利用性を実現します。不要な設計やコードはなく、モジュールとメソッドを拡張できます。</div></div>
+            <div class="_item"><div class="_title font1">性能</div><div class="_description">大規模で複雑なプロジェクトでは、ベンチマーク性能がネイティブコードに匹敵します。同じ機能で StdJS を総合性能で上回るサードパーティライブラリは、ほとんどありません。</div></div>
+            <div class="_item _last"><div class="_title font1">API 設計</div><div class="_description">神経生物学と認知心理学に基づき、連想、推論、記憶がしやすい API を設計し、学習と開発の複雑さを論理的に解決します。</div></div>
+        </div>
+        <div class="_detail _problems">
+            <div class="_title">解決する問題</div>
+            <div class="_problem"><div class="_title font1">コードの重複</div><div class="_content">似た機能のために同じコードを何度も書くことで、時間が失われ、創作が反復作業になります。</div></div>
+            <div class="_problem"><div class="_title font1">機能の実装が困難</div><div class="_content">大規模で複雑な開発では、実装の難しさが創作に使える時間を減らします。</div></div>
+            <div class="_problem"><div class="_title font1">ブラウザー間の非互換性</div><div class="_content">ブラウザーごとの動作の違いにより、エラーや値の不一致、機能の非対応が発生します。</div></div>
+            <div class="_problem"><div class="_title font1">制御性の不足</div><div class="_content">動的に変更できない機能は再利用を制限し、一度限りのコードを増やします。</div></div>
+        </div>
+        <div class="_detail _examples">
+            <div class="_title">コード例</div>
+            <div class="_example"><pre><code class="javascript">/*
+* abc を内容とする span を10個持つ div を作成し、body に追加
+*/
+var abc = new Std.dom("div&gt;span{abc}*10","body");</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* 3つの外部リソースを並行して読み込む
+*/
+Std.require("1.js","1.css","123.png");</code></pre></div>
+        </div>
+        <div class="_detail _projects">
+            <div class="_title">StdJS 関連リンク</div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://www.stdjs.com/">StdJS</a><div class="_content">汎用 JavaScript コアライブラリ。</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://ui.stdjs.com/">Std UI Kit</a><div class="_content">UI コンポーネントライブラリ。</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://doc.stdjs.com/">StdDoc</a><div class="_content">Std ドキュメントセンター。</div></div></div>
+        </div>
+        <div class="_detail _subscribe"><div class="_text">メールアドレスを登録して StdJS の更新情報を受け取れます。</div><div class="_input"><input type="text" id="email" placeholder="you@domain.com"></div><div class="_submit" id="emailSubmit">送信</div><div class="_message font3" id="emailMsg"></div></div>
+    </div>
+</div>
+</body>
+</html>

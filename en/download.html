@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Download StdJS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../style/common/base.css">
+    <link rel="stylesheet" href="../style/common/download.css">
+    <script src="../javascript/common/std.min.js"></script>
+    <script src="../javascript/common/base.js"></script>
+</head>
+<body>
+<div class="header"><div class="_links font2">
+    <a class="_link" href="./"><span class="_name1">Home</span><span class="_name2">Home</span></a>
+    <a class="_link selected" href="download.html"><span class="_name1">Download StdJS</span><span class="_name2">Download</span></a>
+    <a class="_link" href="log.html"><span class="_name1">Project updates</span><span class="_name2">Updates</span></a>
+    <a class="_link" href="https://doc.stdjs.com/"><span class="_name1">API documentation</span><span class="_name2">Docs</span></a>
+</div></div>
+<div class="body">
+    <div class="_client">
+        <div class="_sidebar">
+            <a class="_item selected" href="download.html"><div class="_title">DOWNLOAD</div><div class="_text">Download StdJS</div></a>
+            <a class="_item" href="log.html"><div class="_title">LOG</div><div class="_text">StdJS project updates</div></a>
+            <a class="_item" href="https://doc.stdjs.com/"><div class="_title">DOCUMENTATION</div><div class="_text">Read the StdJS API documentation</div></a>
+            <a class="_item" href="https://doc.stdjs.com/"><div class="_title">TUTORIALS</div><div class="_text">Read technical articles about StdJS</div></a>
+        </div>
+        <div class="_main">
+            <div class="_block">
+                <h3>Latest version</h3>
+                <p><a class="_downloadButton Std_wordnowrap font2" href="../std.min.js" download="std.min.js">Download StdJS {{LastVersion}} ({{LastUptime}})</a></p>
+                <p><a class="_downloadButton Std_wordnowrap font2" href="../std.debug.min.js" download="std.debug.min.js">Download StdJS Debug {{LastVersion}} ({{LastUptime}})</a></p>
+            </div>
+            <div class="_block">
+                <h3>Official source</h3>
+                <p>StdJS extension source:</p>
+                <p><input type="text" readonly value="http://source.stdjs.com/"></p>
+                <p>StdJS extension source Git repository:</p>
+                <p><input type="text" readonly value="https://github.com/stdjs/SourceRepository.git"></p>
+            </div>
+            <div class="_block">
+                <h3>Browser support</h3>
+                <div class="_browsers">
+                    <div class="_browser"><div class="_icon _firefox"></div><div class="_text">Firefox</div><div class="_version">≥ 4.0</div></div>
+                    <div class="_browser"><div class="_icon _IE"></div><div class="_text">IE</div><div class="_version">≥ 6.0</div></div>
+                    <div class="_browser"><div class="_icon _safari"></div><div class="_text">Safari</div><div class="_version">≥ 2.0</div></div>
+                    <div class="_browser"><div class="_icon _chrome"></div><div class="_text">Chrome</div><div class="_version">≥ 4.0</div></div>
+                    <div class="_browser"><div class="_icon _opera"></div><div class="_text">Opera</div><div class="_version">≥ 10.53</div></div>
+                    <div class="_browser"><div class="_icon _konqueror"></div><div class="_text">Konqueror</div><div class="_version">≥ 4.0</div></div>
+                </div>
+            </div>
+            <div class="_block">
+                <h3>Previous versions</h3>
+                <div class="_history"><ul><li class="_item">
+                    <div class="_version"><span class="_version">StdJS 0.21</span><span class="_uptime">({{Uptime}})</span></div>
+                    <div class="_link"><a href="#">Download StdJS</a></div>
+                    <div class="_link"><a href="#">Download StdJS Debug</a></div>
+                    <div class="_description">{{Description}}</div>
+                </li></ul></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>Std.main(function(){Std.dom(".body").on("click","input",function(){this.select();});});</script>
+</body>
+</html>

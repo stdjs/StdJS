@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>StdJS</title>
+    <meta name="description" content="StdJS es una biblioteca JavaScript para desarrolladores web avanzados.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../style/common/base.css">
+    <link rel="stylesheet" href="../style/common/index.css">
+    <script src="../javascript/common/std.min.js"></script>
+    <script src="../javascript/common/base.js"></script>
+    <script src="../javascript/common/index.js"></script>
+    <script type="text/std-animation">
+        @keyframes lockedProjectIcon{0%{filter:brightness(1)}100%{filter:brightness(1.8)}}
+        @keyframes unlockProjectIcon{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+    </script>
+</head>
+<body>
+<div class="header"><div class="_links font2">
+    <a class="_link selected" href="./"><span class="_name1">Inicio</span><span class="_name2">Inicio</span></a>
+    <a class="_link" href="download.html"><span class="_name1">Descargar StdJS</span><span class="_name2">Descargas</span></a>
+    <a class="_link" href="log.html"><span class="_name1">Novedades</span><span class="_name2">Novedades</span></a>
+    <a class="_link" href="https://doc.stdjs.com/"><span class="_name1">Documentación API</span><span class="_name2">Docs</span></a>
+    <a class="_link" href="../en/"><span class="_name1">English</span><span class="_name2">EN</span></a>
+    <a class="_link" href="../zh-cn/"><span class="_name1">简体中文</span><span class="_name2">中文</span></a>
+    <a class="_link" href="../ja/"><span class="_name1">日本語</span><span class="_name2">日本語</span></a>
+</div></div>
+<div class="body">
+    <div class="title"><div class="_name"><h1 class="font1">StdJS</h1></div>
+        <div class="_text">StdJS es una biblioteca JavaScript para desarrolladores web avanzados. Aporta estructura, organización y coordinación a JavaScript, simplificando y aclarando el desarrollo con una eficiencia sin precedentes. Cambia la forma de escribir JavaScript y eleva su valor a un nivel ideal.</div>
+    </div>
+    <div class="client">
+        <div class="_labels _left">
+            <a class="_label" data-with="features" href="#">Características de StdJS</a>
+            <a class="_label" data-with="examples" href="#">Ejemplos de código</a>
+            <a class="_label" data-with="projects" href="#">Enlaces relacionados</a>
+        </div>
+        <a class="_download font1" href="download.html" hidefocus><table><tbody><tr><td><div class="_name">Download</div><div class="_text">Última versión: {{LatestVersion}}</div></td></tr></tbody></table></a>
+        <div class="_labels _right">
+            <a class="_label" data-with="problems" href="#">Problemas abordados</a>
+            <a class="_label" href="https://doc.stdjs.com/">Aprender StdJS</a>
+            <a class="_label" href="mailto:a@stdjs.com">Contacto</a>
+        </div>
+    </div>
+</div>
+<div class="detailPage" id="detailPage" tabindex="1">
+    <div class="_close" title="Cerrar"></div>
+    <div class="_nav">
+        <div class="_item _close" data-action="close" title="Cerrar"></div>
+        <div class="_item _features" data-action="features" title="Características"></div>
+        <div class="_item _problems" data-action="problems" title="Problemas"></div>
+        <div class="_item _examples" data-action="examples" title="Ejemplos"></div>
+        <div class="_item _projects" data-action="projects" title="Enlaces"></div>
+    </div>
+    <div class="_details">
+        <div class="_detail _features">
+            <div class="_title">Características de StdJS</div>
+            <div class="_item"><div class="_title font1">Diseño funcional</div><div class="_description">Corrige defectos de JavaScript y mejora las tecnologías existentes. También incorpora tecnologías propias. Sus funciones son flexibles y adaptables, sin las limitaciones del propio lenguaje.</div></div>
+            <div class="_item _last"><div class="_title font1">Arquitectura interna</div><div class="_description">Una estructura interna detallada y altamente acoplada, con diseño modular y gran reutilización del código. Cada función tiene utilidad práctica; no hay diseños ni líneas de código innecesarios. Los módulos y métodos se pueden ampliar.</div></div>
+            <div class="_item"><div class="_title font1">Rendimiento</div><div class="_description">En proyectos grandes y complejos, los resultados de rendimiento pueden igualar al código nativo. Hay muy pocas bibliotecas de terceros, si es que existe alguna, que superen el rendimiento global de StdJS con las mismas funciones.</div></div>
+            <div class="_item _last"><div class="_title font1">Diseño de API</div><div class="_description">Basadas en la neurobiología y la psicología cognitiva, las API son más fáciles de asociar, deducir y recordar, y abordan la complejidad del aprendizaje y el desarrollo.</div></div>
+        </div>
+        <div class="_detail _problems">
+            <div class="_title">Problemas abordados</div>
+            <div class="_problem"><div class="_title font1">Código repetido</div><div class="_content">Escribir repetidamente el mismo código para funciones similares consume tiempo y convierte la creación en una tarea repetitiva.</div></div>
+            <div class="_problem"><div class="_title font1">Implementación difícil</div><div class="_content">Los proyectos grandes y complejos pueden dificultar el desarrollo y reducir el tiempo dedicado a crear.</div></div>
+            <div class="_problem"><div class="_title font1">Incompatibilidad entre navegadores</div><div class="_content">Las diferencias entre navegadores pueden causar errores, valores inconsistentes y funciones no compatibles.</div></div>
+            <div class="_problem"><div class="_title font1">Control limitado</div><div class="_content">Las funciones que no se pueden modificar dinámicamente limitan la reutilización y generan código de un solo uso.</div></div>
+        </div>
+        <div class="_detail _examples">
+            <div class="_title">Ejemplos de código</div>
+            <div class="_example"><pre><code class="javascript">/*
+* Crear un div con diez span que contienen abc y añadirlo a body.
+*/
+var abc = new Std.dom("div&gt;span{abc}*10","body");</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* Cargar tres recursos externos en paralelo.
+*/
+Std.require("1.js","1.css","123.png");</code></pre></div>
+        </div>
+        <div class="_detail _projects">
+            <div class="_title">Proyectos relacionados</div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://www.stdjs.com/">StdJS</a><div class="_content">Biblioteca central de JavaScript de propósito general.</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://ui.stdjs.com/">Std UI Kit</a><div class="_content">Biblioteca de componentes UI.</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://doc.stdjs.com/">StdDoc</a><div class="_content">Centro de documentación de Std.</div></div></div>
+        </div>
+        <div class="_detail _subscribe"><div class="_text">Deja tu correo para recibir novedades de StdJS.</div><div class="_input"><input type="text" id="email" placeholder="you@domain.com"></div><div class="_submit" id="emailSubmit">Enviar</div><div class="_message font3" id="emailMsg"></div></div>
+    </div>
+</div>
+</body>
+</html>

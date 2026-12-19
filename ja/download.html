@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>StdJS ダウンロード</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../style/common/base.css">
+    <link rel="stylesheet" href="../style/common/download.css">
+    <script src="../javascript/common/std.min.js"></script>
+    <script src="../javascript/common/base.js"></script>
+</head>
+<body>
+<div class="header"><div class="_links font2">
+    <a class="_link" href="./"><span class="_name1">ホーム</span><span class="_name2">ホーム</span></a>
+    <a class="_link selected" href="download.html"><span class="_name1">StdJS ダウンロード</span><span class="_name2">ダウンロード</span></a>
+    <a class="_link" href="log.html"><span class="_name1">関連ログ</span><span class="_name2">ログ</span></a>
+    <a class="_link" href="https://doc.stdjs.com/"><span class="_name1">API ドキュメント</span><span class="_name2">ドキュメント</span></a>
+</div></div>
+<div class="body">
+    <div class="_client">
+        <div class="_sidebar">
+            <a class="_item selected" href="download.html"><div class="_title">DOWNLOAD</div><div class="_text">StdJS ダウンロード</div></a>
+            <a class="_item" href="log.html"><div class="_title">LOG</div><div class="_text">StdJS 関連ログ</div></a>
+            <a class="_item" href="https://doc.stdjs.com/"><div class="_title">DOCUMENTATION</div><div class="_text">StdJS API ドキュメント</div></a>
+            <a class="_item" href="https://doc.stdjs.com/"><div class="_title">TUTORIALS</div><div class="_text">StdJS 技術記事</div></a>
+        </div>
+        <div class="_main">
+            <div class="_block">
+                <h3>最新バージョン</h3>
+                <p><a class="_downloadButton Std_wordnowrap font2" href="../std.min.js" download="std.min.js">StdJS {{LastVersion}} をダウンロード ({{LastUptime}})</a></p>
+                <p><a class="_downloadButton Std_wordnowrap font2" href="../std.debug.min.js" download="std.debug.min.js">StdJS Debug 版 {{LastVersion}} をダウンロード ({{LastUptime}})</a></p>
+            </div>
+            <div class="_block">
+                <h3>公式ソース</h3>
+                <p>StdJS 拡張機能のソース:</p>
+                <p><input type="text" readonly value="http://source.stdjs.com/"></p>
+                <p>StdJS 拡張機能の Git リポジトリ:</p>
+                <p><input type="text" readonly value="https://github.com/stdjs/SourceRepository.git"></p>
+            </div>
+            <div class="_block">
+                <h3>ブラウザー対応</h3>
+                <div class="_browsers">
+                    <div class="_browser"><div class="_icon _firefox"></div><div class="_text">Firefox</div><div class="_version">≥ 4.0</div></div>
+                    <div class="_browser"><div class="_icon _IE"></div><div class="_text">IE</div><div class="_version">≥ 6.0</div></div>
+                    <div class="_browser"><div class="_icon _safari"></div><div class="_text">Safari</div><div class="_version">≥ 2.0</div></div>
+                    <div class="_browser"><div class="_icon _chrome"></div><div class="_text">Chrome</div><div class="_version">≥ 4.0</div></div>
+                    <div class="_browser"><div class="_icon _opera"></div><div class="_text">Opera</div><div class="_version">≥ 10.53</div></div>
+                    <div class="_browser"><div class="_icon _konqueror"></div><div class="_text">Konqueror</div><div class="_version">≥ 4.0</div></div>
+                </div>
+            </div>
+            <div class="_block">
+                <h3>以前のバージョン</h3>
+                <div class="_history"><ul><li class="_item">
+                    <div class="_version"><span class="_version">StdJS 0.21</span><span class="_uptime">({{Uptime}})</span></div>
+                    <div class="_link"><a href="#">StdJS をダウンロード</a></div>
+                    <div class="_link"><a href="#">StdJS Debug 版をダウンロード</a></div>
+                    <div class="_description">{{Description}}</div>
+                </li></ul></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>Std.main(function(){Std.dom(".body").on("click","input",function(){this.select();});});</script>
+</body>
+</html>
