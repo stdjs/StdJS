@@ -59,17 +59,22 @@
     <div class="_details">
         <div class="_detail _features">
             <div class="_title">StdJS features</div>
-            <div class="_item"><div class="_title font1">Functional design</div><div class="_description">Repairs JavaScript's shortcomings and improves existing techniques. It also includes its own technologies. Features are flexible and highly adaptable, without being limited by the language itself.</div></div>
-            <div class="_item _last"><div class="_title font1">Underlying architecture</div><div class="_description">A carefully designed internal structure, highly modular and reusable. Each feature has practical value; there are no unnecessary designs or lines of code. Modules and methods can be extended.</div></div>
-            <div class="_item"><div class="_title font1">Performance</div><div class="_description">In large, complex projects, benchmark performance can be comparable to native code. Few, if any, third-party libraries exceed StdJS in overall performance for the same functionality.</div></div>
-            <div class="_item _last"><div class="_title font1">API design</div><div class="_description">Based on neuroscience and cognitive psychology, the APIs are easier to associate, infer and remember, addressing the complexity of learning and development.</div></div>
+            <div class="_item"><div class="_title font1">Functional design</div><div class="_description">Substantially corrects JavaScript's own shortcomings and greatly improves existing technologies. It also includes several unique technologies. Features are flexible and highly adaptable, without being limited by the language itself.</div></div>
+            <div class="_item _last"><div class="_title font1">Underlying architecture</div><div class="_description">A refined, highly coupled internal structure with an extensive modular design and high code reuse. Every feature has practical value; there are no unnecessary designs or lines of code. Any module or method can be extended.</div></div>
+            <div class="_item"><div class="_title font1">Performance</div><div class="_description">In highly complex, large-scale projects, benchmark performance can match native code. For the same functionality, few third-party libraries—or possibly none—can exceed StdJS in overall performance.</div></div>
+            <div class="_item _last"><div class="_title font1">API design</div><div class="_description">Designed using principles from neurobiology and cognitive psychology, the APIs are easier to associate, reason about and remember, addressing the complexity of learning and development at its source.</div></div>
         </div>
         <div class="_detail _problems">
             <div class="_title">Problems addressed</div>
-            <div class="_problem"><div class="_title font1">Repeated code</div><div class="_content">Writing the same code repeatedly for similar functions takes time and turns creative work into a repetitive process.</div></div>
-            <div class="_problem"><div class="_title font1">Difficult implementation</div><div class="_content">Complex projects can make development difficult and reduce the time available for creative work.</div></div>
-            <div class="_problem"><div class="_title font1">Browser incompatibility</div><div class="_content">Different browser behavior can cause errors, inconsistent values and unsupported features.</div></div>
-            <div class="_problem"><div class="_title font1">Limited control</div><div class="_content">Rigid features that cannot be changed dynamically lead to one-off code and limited reuse.</div></div>
+            <div class="_problem"><div class="_title font1">Repeated code</div><div class="_content">Writing the same code again and again to achieve similar functions wastes time and removes the essence of creation, turning development into a bloated, mechanical and endless repetitive process.</div></div>
+            <div class="_problem"><div class="_title font1">Difficult implementation</div><div class="_content">In large, complex projects, developers may lose the pleasure of creating, doubt their own value and become drained of vitality.</div></div>
+            <div class="_problem"><div class="_title font1">Code pollution</div><div class="_content">In team development, mixed code without consistent standards is difficult to maintain. Conflicting functions disrupt the developer's work.</div></div>
+            <div class="_problem"><div class="_title font1">Low development efficiency</div><div class="_content">Spending time and effort on meaningless problems makes effort and results unequal and diminishes the developer's value.</div></div>
+            <div class="_problem"><div class="_title font1">Low performance</div><div class="_content">Without a strong underlying architecture, execution can be extremely slow.</div></div>
+            <div class="_problem"><div class="_title font1">Poor code style</div><div class="_content">Arbitrary variable names and inconsistent code structure make code difficult to read and understand, creating a distorted result that is unpleasant to read.</div></div>
+            <div class="_problem"><div class="_title font1">Browser incompatibility</div><div class="_content">Different browsers can cause code errors, incorrect values, inconsistent data, mismatched methods and unsupported features.</div></div>
+            <div class="_problem"><div class="_title font1">Lack of control</div><div class="_content">Rigid features that cannot be adjusted or changed dynamically have fixed uses and limited scope, leading to one-off code.</div></div>
+            <div class="_problem"><div class="_title font1">Fragmented design concepts</div><div class="_content">Continually emerging standards and models do not coordinate or integrate. Design approaches can limit developers' perspectives and imagination.</div></div>
         </div>
         <div class="_detail _examples">
             <div class="_title">Code examples</div>
@@ -77,18 +82,164 @@
 * Create a div with ten child spans containing abc, then append it to body.
 */
 var abc = new Std.dom("div&gt;span{abc}*10","body");</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+Use CSS selector syntax to write HTML that can be converted directly to HTML.
+--&gt;
+&lt;script type="text/std-css-selector" render-here="true"&gt;
+    (.header &gt; .title + .navigation) +
+    (.body &gt; .content &gt; span{body content}) +
+    (.footer &gt; .links &gt; (a[href='#']{link1} + a[href='#']{link2}))
+&lt;/script&gt;</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+Create a UI layout with CSS selector syntax, using 80% less code than with JavaScript.
+--&gt;
+&lt;script type="text/std-ui" std-name="test"&gt;
+GridLayout[rows=3][columns=2] &gt; (
+    (Label{Name:} + LineEdit#name) +
+    (Label{Date:} + DateTimeEdit#dateTime) +
+    (Label{Description:} + TextEdit#text)
+)
+&lt;/script&gt;</code></pre></div>
             <div class="_example"><pre><code class="javascript">/*
-* Load three external resources in parallel.
+* Load external resources asynchronously; Std.main runs after all files load.
+* Std.require supports cross-origin files.
 */
-Std.require("1.js","1.css","123.png");</code></pre></div>
+
+// Load three files in parallel
+Std.require("1.js","1.css","123.png");
+
+// Load three files in sequence
+Std.require(["1.js","1.css","123.png"]);</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* Set a code source. Packages are loaded automatically when used.
+* A source can contain thousands of packages; only used packages are loaded.
+*/
+Std.source("StdJS","http://source.stdjs.com");
+
+// Run the callback after loading the ui.Window package
+Std.use("ui.Window",function(){
+    //...
+});
+
+// Load ui.Button and ui.ToolBar when this function runs
+var func1 = Std.func(function(){
+    //....
+},{
+    packages:["ui.Button","ui.ToolBar"]
+});</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* Add CSS rules adapted to the browser engine.
+* Rules can be removed or disabled, and can often replace style or link tags.
+*/
+Std.css({
+    body:{
+        color:"red",
+        transform:"skewY(-6deg)"
+    },
+    span:{
+        color:"black"
+    },
+    "#content":{
+        '&gt;':{
+            p:{
+                lineHeight:"20px"
+            }
+        }
+    }
+});</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+Create animation keyframes compatible with CSS3. StdJS can parse and run them
+without browser support, including in older browsers, and tasks can be paused or stopped.
+--&gt;
+&lt;script type="text/std-animation"&gt;
+@keyframes testKeyframe{
+    0%{
+      width:50px;
+      height:100px;
+      background:red;
+    }
+    50%{
+      width:90px;
+      height:120px;
+      background:blue;
+      color:red;
+      animation-timing-function:ease;
+    }
+    100%{
+      height:150px;
+      width:300px;
+      background:green;
+      color:blue;
+    }
+}
+&lt;/script&gt;</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+High-performance templates with shorthand and JavaScript syntax.
+--&gt;
+&lt;script type="text/std-template" std-name="tpl1"&gt;
+    &lt;?@include 'header.tpl'?&gt;
+    &lt;div class="title"&gt;&lt;?=title?&gt;&lt;/div&gt;
+    &lt;?#each abc as index,value?&gt;
+    &lt;div class="item"&gt;
+        &lt;div class="_index"&gt;&lt;?=index?&gt;&lt;/div&gt;
+        &lt;div class="_value"&gt;&lt;?=value?&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;?/each?&gt;
+&lt;/script&gt;
+
+&lt;script&gt;
+    Std.main(function(){
+        Std.template("tpl1").renderTo("body",{
+            abc:["first","second","last"],
+            title:"title text"
+        });
+    })
+&lt;/script&gt;</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* Create modules A and B, with B inheriting from A.
+* B inherits A's static methods, options and models. Modules and methods can be extended repeatedly.
+*/
+var A = Std.module({
+    model:"events",
+    option:{
+        width:32,
+        height:32,
+        name:"test"
+    },
+    static:{
+        func1:function(){ console.log("static func1"); },
+        func2:function(){ console.log("static func2"); }
+    },
+    public:{
+        func1:function(){ console.log("func1_A"); },
+        func2:function(){ console.log(this.opts.name); }
+    },
+    main:function(option){
+        this.init_opts(option);
+        console.log("main_a");
+    }
+});
+
+// Create module B, inherit from A, and extend func1
+var B = Std.module({
+    parent:A,
+    option:{name:"testB"},
+    extend:{
+        func1:function(){ console.log("func1_B"); }
+    },
+    main:function(){ console.log("main_b"); }
+});
+
+var a = new A({width:44});
+var b = new B({width:56});</code></pre></div>
         </div>
         <div class="_detail _projects">
             <div class="_title">Related projects</div>
             <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://www.stdjs.com/">StdJS</a><div class="_content">General-purpose JavaScript core library.</div></div></div>
-            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://ui.stdjs.com/">Std UI Kit</a><div class="_content">UI component library.</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://ui.stdjs.com/">Std UI Kit</a><div class="_content">Rich, high-performance UI component library.</div></div></div>
             <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://doc.stdjs.com/">StdDoc</a><div class="_content">Std documentation center.</div></div></div>
         </div>
-        <div class="_detail _subscribe"><div class="_text">Leave your email address to receive StdJS updates.</div><div class="_input"><input type="text" id="email" placeholder="you@domain.com"></div><div class="_submit" id="emailSubmit">Submit</div><div class="_message font3" id="emailMsg"></div></div>
+        <div class="_detail _subscribe"><div class="_text">We strongly recommend leaving your email address. When StdJS has news, we will send the details to your inbox as soon as possible.</div><div class="_input"><input type="text" id="email" placeholder="you@domain.com"></div><div class="_submit" id="emailSubmit">Submit</div><div class="_message font3" id="emailMsg"></div></div>
     </div>
 </div>
 </body>

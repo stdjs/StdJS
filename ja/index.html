@@ -55,17 +55,22 @@
     <div class="_details">
         <div class="_detail _features">
             <div class="_title">StdJS の特長</div>
-            <div class="_item"><div class="_title font1">機能設計</div><div class="_description">JavaScript 自体の欠点を修正し、既存技術を改良します。独自技術も複数備え、柔軟で拡張性が高く、言語自体の制約を受けません。</div></div>
-            <div class="_item _last"><div class="_title font1">基盤アーキテクチャ</div><div class="_description">精緻で結合度の高い内部構造と、モジュール化された設計により、高いコード再利用性を実現します。不要な設計やコードはなく、モジュールとメソッドを拡張できます。</div></div>
-            <div class="_item"><div class="_title font1">性能</div><div class="_description">大規模で複雑なプロジェクトでは、ベンチマーク性能がネイティブコードに匹敵します。同じ機能で StdJS を総合性能で上回るサードパーティライブラリは、ほとんどありません。</div></div>
-            <div class="_item _last"><div class="_title font1">API 設計</div><div class="_description">神経生物学と認知心理学に基づき、連想、推論、記憶がしやすい API を設計し、学習と開発の複雑さを論理的に解決します。</div></div>
+            <div class="_item"><div class="_title font1">機能設計</div><div class="_description">JavaScript 自体の欠点を大幅に修正し、既存技術を大きく改良します。独自の技術も複数備え、柔軟で拡張性が高く、言語自体の制約を受けません。</div></div>
+            <div class="_item _last"><div class="_title font1">基盤アーキテクチャ</div><div class="_description">精緻で結合度の高い内部構造、徹底したモジュール設計、高いコード再利用性を備えています。すべての機能に実用性があり、不要な設計やコードはありません。モジュールやメソッドを拡張できます。</div></div>
+            <div class="_item"><div class="_title font1">性能</div><div class="_description">大規模で複雑なプロジェクトでは、ベンチマーク性能がネイティブコードに匹敵します。同じ機能で StdJS の総合性能を上回るサードパーティライブラリは、ほとんどありません。</div></div>
+            <div class="_item _last"><div class="_title font1">API 設計</div><div class="_description">神経生物学と認知心理学の原理に基づき、連想、推論、記憶がしやすい API を設計し、学習と開発の複雑さを根本から解決します。</div></div>
         </div>
         <div class="_detail _problems">
             <div class="_title">解決する問題</div>
-            <div class="_problem"><div class="_title font1">コードの重複</div><div class="_content">似た機能のために同じコードを何度も書くことで、時間が失われ、創作が反復作業になります。</div></div>
-            <div class="_problem"><div class="_title font1">機能の実装が困難</div><div class="_content">大規模で複雑な開発では、実装の難しさが創作に使える時間を減らします。</div></div>
-            <div class="_problem"><div class="_title font1">ブラウザー間の非互換性</div><div class="_content">ブラウザーごとの動作の違いにより、エラーや値の不一致、機能の非対応が発生します。</div></div>
-            <div class="_problem"><div class="_title font1">制御性の不足</div><div class="_content">動的に変更できない機能は再利用を制限し、一度限りのコードを増やします。</div></div>
+            <div class="_problem"><div class="_title font1">コードの重複</div><div class="_content">似た機能を実現するために同じコードを何度も書くことで、多くの時間が失われ、創作が肥大化した機械的で終わりのない反復作業になります。</div></div>
+            <div class="_problem"><div class="_title font1">機能の実装が困難</div><div class="_content">大規模で複雑な開発では創作の楽しさを感じにくくなり、開発者が自分の価値を否定し、活力を失うことがあります。</div></div>
+            <div class="_problem"><div class="_title font1">コードの混乱</div><div class="_content">複数人で開発するとコードが混在し、標準がないため保守が難しくなり、機能同士が衝突します。</div></div>
+            <div class="_problem"><div class="_title font1">開発効率の低下</div><div class="_content">意味のない問題に多くの時間と労力を費やすことで、投入した労力と結果が釣り合わず、開発者の価値が損なわれます。</div></div>
+            <div class="_problem"><div class="_title font1">性能の低下</div><div class="_content">優れた基盤アーキテクチャがなければ、実行速度が非常に遅くなります。</div></div>
+            <div class="_problem"><div class="_title font1">コードスタイルの悪さ</div><div class="_content">一貫性のない変数名やコード構成は、コードを読みにくく理解しにくいものにします。</div></div>
+            <div class="_problem"><div class="_title font1">ブラウザー間の非互換性</div><div class="_content">ブラウザーごとの違いにより、コードエラー、値の誤り、データの混乱、メソッドの不統一、機能の非対応が発生します。</div></div>
+            <div class="_problem"><div class="_title font1">制御性の不足</div><div class="_content">動的に調整・変更できない機能は用途が固定され、適用範囲も限られるため、一度限りのコードを繰り返し書くことになります。</div></div>
+            <div class="_problem"><div class="_title font1">設計思想の分化</div><div class="_content">次々と現れる規範やモデルが互いに協調・統合されず、設計手法が開発者の視野や認識を狭め、想像力を乏しくします。</div></div>
         </div>
         <div class="_detail _examples">
             <div class="_title">コード例</div>
@@ -73,18 +78,158 @@
 * abc を内容とする span を10個持つ div を作成し、body に追加
 */
 var abc = new Std.dom("div&gt;span{abc}*10","body");</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+CSS selector 構文で HTML を記述し、そのまま HTML に変換します。
+--&gt;
+&lt;script type="text/std-css-selector" render-here="true"&gt;
+    (.header &gt; .title + .navigation) +
+    (.body &gt; .content &gt; span{body content}) +
+    (.footer &gt; .links &gt; (a[href='#']{link1} + a[href='#']{link2}))
+&lt;/script&gt;</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+CSS selector 文字列を使って UI レイアウトを作成し、JavaScript で作成する場合よりコードを80%削減します。
+--&gt;
+&lt;script type="text/std-ui" std-name="test"&gt;
+GridLayout[rows=3][columns=2] &gt; (
+    (Label{名前:} + LineEdit#name) +
+    (Label{日付:} + DateTimeEdit#dateTime) +
+    (Label{説明:} + TextEdit#text)
+)
+&lt;/script&gt;</code></pre></div>
             <div class="_example"><pre><code class="javascript">/*
-* 3つの外部リソースを並行して読み込む
+* 外部リソースを非同期で読み込み、すべての読み込み後に Std.main を実行します。
+* Std.require はクロスオリジンのファイル読み込みに対応します。
 */
-Std.require("1.js","1.css","123.png");</code></pre></div>
+
+// 3つのファイルを並行して読み込む
+Std.require("1.js","1.css","123.png");
+
+// 3つのファイルを順番に読み込む
+Std.require(["1.js","1.css","123.png"]);</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* コードソースを設定します。パッケージは使用時に自動で読み込まれます。
+* 数千のパッケージを含められ、使用するパッケージのみ読み込みます。
+*/
+Std.source("StdJS","http://source.stdjs.com");
+
+// ui.Window の読み込み後にコールバックを実行
+Std.use("ui.Window",function(){
+    //...
+});
+
+// この関数の実行時に ui.Button と ui.ToolBar を読み込む
+var func1 = Std.func(function(){
+    //....
+},{
+    packages:["ui.Button","ui.ToolBar"]
+});</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* ブラウザーのエンジンに合わせて CSS ルールを追加します。
+* ルールの削除・無効化ができ、多くの場合 style や link タグを置き換えられます。
+*/
+Std.css({
+    body:{
+        color:"red",
+        transform:"skewY(-6deg)"
+    },
+    span:{
+        color:"black"
+    },
+    "#content":{
+        '&gt;':{
+            p:{
+                lineHeight:"20px"
+            }
+        }
+    }
+});</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+CSS3 と互換性のあるアニメーションキーフレームを作成します。
+StdJS は古いブラウザーでも解析・実行でき、タスクを一時停止・停止できます。
+--&gt;
+&lt;script type="text/std-animation"&gt;
+@keyframes testKeyframe{
+    0%{
+      width:50px;
+      height:100px;
+      background:red;
+    }
+    50%{
+      width:90px;
+      height:120px;
+      background:blue;
+      color:red;
+      animation-timing-function:ease;
+    }
+    100%{
+      height:150px;
+      width:300px;
+      background:green;
+      color:blue;
+    }
+}
+&lt;/script&gt;</code></pre></div>
+            <div class="_example"><pre><code class="html">&lt;!--
+省略構文と JavaScript 構文を備えた高性能テンプレート。
+--&gt;
+&lt;script type="text/std-template" std-name="tpl1"&gt;
+    &lt;?@include 'header.tpl'?&gt;
+    &lt;div class="title"&gt;&lt;?=title?&gt;&lt;/div&gt;
+    &lt;?#each abc as index,value?&gt;
+    &lt;div class="item"&gt;
+        &lt;div class="_index"&gt;&lt;?=index?&gt;&lt;/div&gt;
+        &lt;div class="_value"&gt;&lt;?=value?&gt;&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;?/each?&gt;
+&lt;/script&gt;
+
+&lt;script&gt;
+    Std.main(function(){
+        Std.template("tpl1").renderTo("body",{
+            abc:["first","second","last"],
+            title:"title text"
+        });
+    })
+&lt;/script&gt;</code></pre></div>
+            <div class="_example"><pre><code class="javascript">/*
+* モジュール A と B を作成し、B を A の子モジュールにします。
+* B は A の静的メソッド、オプション、モデルを継承し、機能を拡張できます。
+*/
+var A = Std.module({
+    model:"events",
+    option:{width:32,height:32,name:"test"},
+    static:{
+        func1:function(){ console.log("static func1"); },
+        func2:function(){ console.log("static func2"); }
+    },
+    public:{
+        func1:function(){ console.log("func1_A"); },
+        func2:function(){ console.log(this.opts.name); }
+    },
+    main:function(option){
+        this.init_opts(option);
+        console.log("main_a");
+    }
+});
+
+// A を継承し func1 を拡張するモジュール B
+var B = Std.module({
+    parent:A,
+    option:{name:"testB"},
+    extend:{func1:function(){ console.log("func1_B"); }},
+    main:function(){ console.log("main_b"); }
+});
+
+var a = new A({width:44});
+var b = new B({width:56});</code></pre></div>
         </div>
         <div class="_detail _projects">
             <div class="_title">StdJS 関連リンク</div>
             <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://www.stdjs.com/">StdJS</a><div class="_content">汎用 JavaScript コアライブラリ。</div></div></div>
-            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://ui.stdjs.com/">Std UI Kit</a><div class="_content">UI コンポーネントライブラリ。</div></div></div>
+            <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://ui.stdjs.com/">Std UI Kit</a><div class="_content">豊富な高性能 UI コンポーネントライブラリ。</div></div></div>
             <div class="_project"><div class="_icon _unlock"></div><div class="_info"><a class="_name" href="https://doc.stdjs.com/">StdDoc</a><div class="_content">Std ドキュメントセンター。</div></div></div>
         </div>
-        <div class="_detail _subscribe"><div class="_text">メールアドレスを登録して StdJS の更新情報を受け取れます。</div><div class="_input"><input type="text" id="email" placeholder="you@domain.com"></div><div class="_submit" id="emailSubmit">送信</div><div class="_message font3" id="emailMsg"></div></div>
+        <div class="_detail _subscribe"><div class="_text">メールアドレスの登録をおすすめします。StdJS の新しいお知らせがある際は、詳細をメールで速やかにお送りします。</div><div class="_input"><input type="text" id="email" placeholder="you@domain.com"></div><div class="_submit" id="emailSubmit">送信</div><div class="_message font3" id="emailMsg"></div></div>
     </div>
 </div>
 </body>
